@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Destinations — Travel Explorer</title>
+  <meta name="description" content="Browse eight destinations, filter, favourite, and earn trivia stamps for your Explorer Passport." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main" class="wrap">
+    <div class="page-with-passport">
+      <div>
+        <section class="section" aria-labelledby="dest-title">
+          <div class="section__head">
+            <div>
+              <h1 class="section__title" id="dest-title">Destinations</h1>
+              <p class="section__sub">Filter the collection, save favourites, open details, and earn a stamp by answering each city’s trivia.</p>
+            </div>
+          </div>
+
+          <div class="panel reveal">
+            <div class="filters">
+              <div class="field">
+                <label for="dest-search">Search</label>
+                <input type="search" id="dest-search" placeholder="City or country" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="dest-region">Region</label>
+                <select id="dest-region"><option value="">Any</option></select>
+              </div>
+              <div class="field">
+                <label for="dest-budget">Budget</label>
+                <select id="dest-budget">
+                  <option value="">Any</option>
+                  <option value="budget">Budget</option>
+                  <option value="mid">Mid-range</option>
+                  <option value="luxury">Luxury</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="dest-style">Style</label>
+                <select id="dest-style">
+                  <option value="">Any</option>
+                  <option value="culture">Culture</option>
+                  <option value="adventure">Adventure</option>
+                  <option value="relax">Relax</option>
+                  <option value="food">Food</option>
+                  <option value="city">City</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="dest-fav-only">Show</label>
+                <select id="dest-fav-only">
+                  <option value="">All destinations</option>
+                  <option value="fav">Favourites only</option>
+                </select>
+              </div>
+            </div>
+            <p class="estimate-note">Daily costs are illustrative AED estimates for student planning — not live quotes.</p>
+            <div id="dest-grid" class="grid-dest" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+      <div id="passport-slot"></div>
+    </div>
+  </main>
+
+  <div class="modal" id="dest-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close="1"></div>
+    <div class="modal__panel" role="document">
+      <button type="button" class="modal__close" data-close="1" aria-label="Close details">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/gamification.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/destinations.js"></script>
+</body>
+</html>

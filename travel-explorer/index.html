@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel Explorer — Discover your next journey</title>
+  <meta name="description" content="Student travel guide and trip planner with Explorer Passport gamification. Costs in AED (illustrative)." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="hero" aria-label="Travel Explorer hero">
+    <div class="hero__media">
+      <img src="assets/images/hero.jpg" alt="Traveller overlooking a coastal mountain landscape at golden hour" width="1600" height="900" />
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="hero__content">
+      <h1 class="hero__brand">Travel Explorer</h1>
+      <p class="hero__lead">Find destinations that match your pace, plan a three-day adventure, and stamp your Explorer Passport along the way.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="#finder">Find a destination</a>
+        <a class="btn btn--ghost" href="#quiz">Take the personality quiz</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" class="wrap">
+    <div class="page-with-passport">
+      <div>
+        <section class="section reveal" id="finder" aria-labelledby="finder-title">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" id="finder-title">Destination finder</h2>
+              <p class="section__sub">Filter by region, budget band, and travel style. Estimates are in AED and illustrative only.</p>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="filters">
+              <div class="field">
+                <label for="filter-region">Region</label>
+                <select id="filter-region">
+                  <option value="">Any region</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-budget">Budget</label>
+                <select id="filter-budget">
+                  <option value="">Any budget</option>
+                  <option value="budget">Budget-friendly</option>
+                  <option value="mid">Mid-range</option>
+                  <option value="luxury">Luxury</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-style">Style</label>
+                <select id="filter-style">
+                  <option value="">Any style</option>
+                  <option value="culture">Culture</option>
+                  <option value="adventure">Adventure</option>
+                  <option value="relax">Relax</option>
+                  <option value="food">Food</option>
+                  <option value="city">City</option>
+                </select>
+              </div>
+            </div>
+            <div id="finder-results" class="grid-dest" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="featured" aria-labelledby="featured-title">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" id="featured-title">Featured escapes</h2>
+              <p class="section__sub">Eight hand-picked stops — from neon Tokyo to alpine Interlaken.</p>
+            </div>
+            <a class="btn btn--outline" href="destinations.html">Browse all</a>
+          </div>
+          <div id="featured-grid" class="grid-dest"></div>
+        </section>
+
+        <section class="section reveal" id="film" aria-labelledby="film-title">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" id="film-title">Wander reel</h2>
+              <p class="section__sub">A short travel clip with captions — press play when you are ready.</p>
+            </div>
+          </div>
+          <div class="video-block">
+            <video controls preload="metadata" poster="assets/images/hero.jpg">
+              <source src="assets/video/wander.mp4" type="video/mp4" />
+              <track kind="captions" src="assets/captions/wander.vtt" srclang="en" label="English" default />
+              Sorry, your browser does not support embedded video.
+            </video>
+            <p class="video-caption">Clip credit: Pexels (royalty-free). Captions included for accessibility.</p>
+          </div>
+        </section>
+
+        <section class="section reveal" id="quiz" aria-labelledby="quiz-title">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" id="quiz-title">Traveller personality quiz</h2>
+              <p class="section__sub">Four quick choices. Complete once for +10 Explorer Passport points.</p>
+            </div>
+          </div>
+          <div class="panel" id="personality-quiz"></div>
+        </section>
+      </div>
+      <div id="passport-slot"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/gamification.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

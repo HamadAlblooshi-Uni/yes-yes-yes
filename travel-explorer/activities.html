@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Activities — Travel Explorer</title>
+  <meta name="description" content="Build a three-day adventure plan across categories and unlock the Adventure Planner badge." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main" class="wrap">
+    <div class="page-with-passport">
+      <div>
+        <section class="section" aria-labelledby="act-title">
+          <div class="section__head">
+            <div>
+              <h1 class="section__title" id="act-title">Adventure Planner</h1>
+              <p class="section__sub">Pick a destination, then fill all three days with activities from at least two categories to earn the +20 Planner badge.</p>
+            </div>
+          </div>
+
+          <div class="panel reveal">
+            <div class="filters">
+              <div class="field">
+                <label for="plan-destination">Destination</label>
+                <select id="plan-destination"></select>
+              </div>
+              <div class="field">
+                <label for="plan-category">Filter activities</label>
+                <select id="plan-category">
+                  <option value="">All categories</option>
+                  <option value="culture">Culture</option>
+                  <option value="adventure">Adventure</option>
+                  <option value="relax">Relax</option>
+                  <option value="food">Food</option>
+                  <option value="city">City</option>
+                </select>
+              </div>
+            </div>
+
+            <h2 class="section__title" style="font-size:1.2rem;margin:0.5rem 0 0.75rem">Your 3-day plan</h2>
+            <div class="planner-days" id="planner-days" aria-live="polite"></div>
+            <p class="estimate-note" id="plan-status" style="margin-top:0.85rem"></p>
+            <div class="btn-row" style="margin-top:0.75rem">
+              <button type="button" class="btn btn--primary" id="plan-save">Save plan &amp; check badge</button>
+              <button type="button" class="btn btn--outline" id="plan-clear">Clear plan</button>
+            </div>
+          </div>
+
+          <div class="panel reveal" style="margin-top:1rem">
+            <h2 class="section__title" style="font-size:1.2rem;margin:0 0 0.35rem">Available activities</h2>
+            <p class="section__sub" style="margin-bottom:0.75rem">Tap add to place an activity on the selected day. Costs are illustrative AED estimates.</p>
+            <div class="field" style="max-width:200px">
+              <label for="plan-day-target">Add to day</label>
+              <select id="plan-day-target">
+                <option value="0">Day 1</option>
+                <option value="1">Day 2</option>
+                <option value="2">Day 3</option>
+              </select>
+            </div>
+            <div id="activity-list" class="activity-list"></div>
+          </div>
+        </section>
+      </div>
+      <div id="passport-slot"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/gamification.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/activities.js"></script>
+</body>
+</html>

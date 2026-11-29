@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Travel Explorer</title>
+  <meta name="description" content="Send a demo enquiry and review your journey summary from Explorer Passport progress." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main" class="wrap">
+    <div class="page-with-passport">
+      <div>
+        <section class="section" aria-labelledby="contact-title">
+          <div class="section__head">
+            <div>
+              <h1 class="section__title" id="contact-title">Contact</h1>
+              <p class="section__sub">Demo form only — nothing is emailed. Validate your details and review the journey you have explored so far.</p>
+            </div>
+          </div>
+
+          <div class="contact-layout">
+            <div class="panel reveal">
+              <div class="success-banner" id="form-success" role="status">
+                Thanks! Your demo enquiry was validated locally. No message was sent.
+              </div>
+              <form id="contact-form" novalidate>
+                <div class="field">
+                  <label for="c-name">Full name</label>
+                  <input type="text" id="c-name" name="name" autocomplete="name" required minlength="2" />
+                  <div class="field-error" id="err-name" hidden></div>
+                </div>
+                <div class="field">
+                  <label for="c-email">Email</label>
+                  <input type="email" id="c-email" name="email" autocomplete="email" required />
+                  <div class="field-error" id="err-email" hidden></div>
+                </div>
+                <div class="field">
+                  <label for="c-interest">Interested destination</label>
+                  <select id="c-interest" name="interest">
+                    <option value="">No preference yet</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="c-message">Message</label>
+                  <textarea id="c-message" name="message" required minlength="10" placeholder="Tell us what you want to explore…"></textarea>
+                  <div class="field-error" id="err-message" hidden></div>
+                  <p class="field-hint">At least 10 characters. This form does not deliver messages.</p>
+                </div>
+                <button type="submit" class="btn btn--primary">Validate &amp; submit demo</button>
+              </form>
+            </div>
+
+            <aside class="panel reveal" aria-labelledby="journey-title">
+              <h2 class="section__title" id="journey-title" style="font-size:1.2rem;margin:0 0 0.5rem">Your journey summary</h2>
+              <p class="section__sub" style="margin-bottom:0.85rem">Pulled from Explorer Passport progress on this device.</p>
+              <div id="journey-summary"></div>
+            </aside>
+          </div>
+        </section>
+      </div>
+      <div id="passport-slot"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/gamification.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
